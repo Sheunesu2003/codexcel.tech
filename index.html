@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>codexceltech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        background-color: #ffffff;
+color: #1e293b;
+        }
+        .primary-bg {
+            background-color: #2563eb;
+        }
+        
+        .primary-text {
+            color: #2563eb;
+        }
+        .secondary-bg {
+            background-color: #000000;
+        }
+        
+        .secondary-text {
+            color: #000000;
+        }
+.hero-gradient {
+            background: linear-gradient(135deg, #2563eb 0%, #000000 100%);
+}
+        
+        .nav-link:hover {
+            color: #3b82f6;
+        }
+        
+        .btn-primary {
+            background-color: #3b82f6;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background-color: #10b981;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #059669;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600"> <img src="codexcel-logo-1.png" alt="" style="width: 10px;"> </a>
+</div>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="nav-link font-medium">Home</a>
+                <a href="#services" class="nav-link font-medium">Services</a>
+                <a href="#portfolio" class="nav-link font-medium">Portfolio</a>
+                <a href="#about" class="nav-link font-medium">About</a>
+                <a href="#contact" class="nav-link font-medium">Contact</a>
+            </div>
+            
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Creative Digital Solutions That Grow Your Business</h1>
+                <p class="text-xl mb-8">We help brands stand out with stunning designs, powerful websites, and strategic digital marketing.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="btn-primary text-white px-6 py-3 rounded-full font-medium">Get Started</a>
+                    <a href="#portfolio" class="bg-white primary-text px-6 py-3 rounded-full font-medium">View Work</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="http://static.photos/technology/640x360/1" alt="Digital Marketing" class="rounded-lg shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Our Services</h2>
+                <p class="text-lg max-w-2xl mx-auto">Comprehensive digital solutions tailored to your business needs</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="primary-text mb-4">
+                        <i data-feather="code" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Web Design & Development</h3>
+                    <p>Custom, responsive websites built with modern technologies for optimal performance and user experience.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="primary-text mb-4">
+                        <i data-feather="layout" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">UI/UX Design</h3>
+                    <p>Intuitive interfaces and seamless user experiences that drive engagement and conversions.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="primary-text mb-4">
+                        <i data-feather="smartphone" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">App Development</h3>
+                    <p>Cross-platform mobile applications that connect you with your customers anytime, anywhere.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="primary-text mb-4">
+                        <i data-feather="bar-chart-2" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Digital Marketing</h3>
+                    <p>Data-driven strategies to increase your online visibility and drive targeted traffic to your business.</p>
+                </div>
+</div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Our Portfolio</h2>
+                <p class="text-lg max-w-2xl mx-auto">See some of our recent work that helped businesses grow</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="portfolio-item rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                    <img src="http://static.photos/business/640x360/2" alt="Project 1" class="w-full h-64 object-cover">
+                    <div class="p-6 bg-white">
+                        <h3 class="text-xl font-bold mb-2">E-commerce Website</h3>
+                        <p class="mb-4">A complete online store with seamless checkout experience</p>
+                        <a href="#" class="primary-text font-medium">View Project →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                    <img src="http://static.photos/business/640x360/3" alt="Project 2" class="w-full h-64 object-cover">
+                    <div class="p-6 bg-white">
+                        <h3 class="text-xl font-bold mb-2">Corporate Branding</h3>
+                        <p class="mb-4">Complete visual identity for a financial services company</p>
+                        <a href="#" class="primary-text font-medium">View Project →</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                    <img src="http://static.photos/business/640x360/4" alt="Project 3" class="w-full h-64 object-cover">
+                    <div class="p-6 bg-white">
+                        <h3 class="text-xl font-bold mb-2">Marketing Campaign</h3>
+                        <p class="mb-4">Social media strategy that increased engagement by 300%</p>
+                        <a href="#" class="primary-text font-medium">View Project →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="btn-primary text-white px-8 py-3 rounded-full font-medium">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <img src="http://static.photos/office/640x360/5" alt="Our Team" class="rounded-lg shadow-xl">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">About Codexcel Technologies</h2>
+                    <p class="mb-6">We're a passionate team of designers, developers, and marketers dedicated to helping businesses thrive in the digital space.</p>
+                    
+                    <div class="mb-6">
+                        <div class="flex items-center mb-4">
+                            <div class="secondary-bg rounded-full p-2 mr-4">
+                                <i data-feather="check" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <p class="font-medium">5+ years of combined experience</p>
+                        </div>
+                        
+                        <div class="flex items-center mb-4">
+                            <div class="secondary-bg rounded-full p-2 mr-4">
+                                <i data-feather="check" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <p class="font-medium">100+ satisfied clients</p>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="secondary-bg rounded-full p-2 mr-4">
+                                <i data-feather="check" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <p class="font-medium">Custom solutions for every business</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn-secondary text-white px-8 py-3 rounded-full font-medium inline-block">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">What Our Clients Say</h2>
+                <p class="text-lg max-w-2xl mx-auto">Don't just take our word for it - hear from businesses we've helped</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex mb-4">
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                    </div>
+                    <p class="mb-6">"Codexcel Technologies transformed our online presence. Our website traffic has tripled since they redesigned our site and implemented their marketing strategy."</p>
+                    <div class="flex items-center">
+                        <img src="AFRICAN-PRIDE.png" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Munashe Zimbudzi</p>
+                            <p class="text-sm text-gray-500">CEO, African Pride.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex mb-4">
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                    </div>
+                    <p class="mb-6">"The branding work they did for us perfectly captured our company's values. We've received countless compliments on our new visual identity."</p>
+                    <div class="flex items-center">
+                        <img src="http://static.photos/people/200x200/2" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Oliver Chivima</p>
+                            <p class="text-sm text-gray-500">CEO, Tac-Tic</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <div class="flex mb-4">
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                    </div>
+                    <p class="mb-6">"Their team is professional, creative, and delivers on time. Our website has seen a 40% increase in conversions since their redesign."</p>
+                    <div class="flex items-center">
+                        <img src="Chako Logo.png" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Silvester Chako</p>
+                            <p class="text-sm text-gray-500">Founder, Sly Chako Investments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 primary-bg text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Grow Your Business Online?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Let's discuss how we can help you achieve your digital goals</p>
+            <a href="#contact" class="bg-white primary-text px-8 py-3 rounded-full font-medium inline-block hover:bg-gray-100 transition">Get a Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl font-bold mb-6">Get In Touch</h2>
+                    <p class="mb-8">Have a project in mind or questions about our services? Reach out to us and we'll get back to you within 24 hours.</p>
+                    
+                    <div class="mb-8">
+                        <div class="flex items-center mb-4">
+                            <div class="secondary-bg rounded-full p-2 mr-4">
+                                <i data-feather="mail" class="w-5 h-5 text-white"></i>
+                            </div>
+            <p>codexceltech@gmail.com</p>
+</div>
+                        
+                        <div class="flex items-center mb-4">
+                            <div class="secondary-bg rounded-full p-2 mr-4">
+                                <i data-feather="phone" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <p>0776294155</p>
+</div>
+                        
+                        <div class="flex items-center">
+                            <div class="secondary-bg rounded-full p-2 mr-4">
+                                <i data-feather="map-pin" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <p>053 Creative Ave, Harare, Zimbabwe</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-gray-100 p-3 rounded-full">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-100 p-3 rounded-full">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-100 p-3 rounded-full">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-100 p-3 rounded-full">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <form class="bg-gray-50 p-8 rounded-xl shadow-sm">
+                        <div class="mb-6">
+                            <label for="name" class="block mb-2 font-medium">Your Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block mb-2 font-medium">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="service" class="block mb-2 font-medium">Service Interested In</label>
+                            <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Select a service</option>
+                                <option value="web-design">Web Design & Development</option>
+                                <option value="ui-ux">UI/UX Design</option>
+                                <option value="app-dev">App Development</option>
+                                <option value="digital-marketing">Digital Marketing</option>
+                                <option value="other">Other</option>
+</select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block mb-2 font-medium">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary text-white px-8 py-3 rounded-full font-medium w-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Codexcel Technologies</h3>
+                    <p>Innovative digital solutions to power your business growth and online presence.</p>
+</div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-400 transition">Web Design & Development</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">UI/UX Design</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">App Development</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Digital Marketing</a></li>
+                    </ul>
+</div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-400 transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Portfolio</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Testimonials</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="hover:text-blue-400 transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="hover:text-blue-400 transition">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="hover:text-blue-400 transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="hover:text-blue-400 transition">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    <p>Subscribe to our newsletter</p>
+                    <div class="flex mt-2">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg text-gray-900 focus:outline-none">
+                        <button class="secondary-bg px-4 py-2 rounded-r-lg">
+                            <i data-feather="send" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p>&copy; 2025 Codexcel Technologies. All rights reserved.</p>
+</div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Mobile menu toggle
+        const menuButton = document.querySelector('button[aria-label="menu"]');
+        const mobileMenu = document.querySelector('#mobile-menu');
+        
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
